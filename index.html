@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hydrocarbon Game</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>🌟 HYDROCARBON GAME 🌟</h1>
+
+  <div class="menu">
+    <h2>Choose a Mode</h2>
+    <button onclick="startQuiz()">🧪 Quiz Mode</button>
+    <button onclick="startGuess()">🔍 Guess the Hydrocarbon</button>
+  </div>
+
+  <div class="quiz">
+    <h2>🧪 Quiz Mode</h2>
+    <div class="question"></div>
+    <div class="options"></div>
+    <div class="score"></div>
+  </div>
+
+  <div class="guess">
+    <h2>🔍 Guess the Hydrocarbon</h2>
+    <div class="structure"></div>
+    <input type="text" id="guessInput" placeholder="Enter your guess...">
+    <br>
+    <button onclick="checkGuess()">Submit</button>
+    <div class="score"></div>
+  </div>
+
+  <div class="result">
+    <h2>🏁 Game Over!</h2>
+    <div class="finalScore"></div>
+    <button onclick="showMenu()">Back to Menu</button>
+  </div>
+
+<script src="script.js"></script>
+</body>
+</html>
